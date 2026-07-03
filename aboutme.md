@@ -15,5 +15,5 @@ Kelebihan (Pros)
 
 Kekurangan (Cons)
 1. Risiko Mengikis Logika Dasar, Terlalu sering copy-paste solusi dari AI tanpa memahaminya berisiko membuat kita bingung saat harus menyelesaikan error secara mandiri.
-2. Masalah Akurasi & Versi, AI kadang memberikan saran sintaksis PHP/Laravel atau class CSS yang sudah usang dan tidak sesuai dengan versi terbaru yang kita gunakan.
+2. Masalah Akurasi & Versi, AI kadang memberikan saran sintaks PHP/Laravel atau class CSS yang sudah usang dan tidak sesuai dengan versi terbaru yang kita gunakan.
 3. Abai terhadap Validasi Manual, Kode dari AI sering kali langsung dijalankan begitu saja, padahal pemahaman manual tentang struktur database dan kebersihan kode (clean code) tetap sepenuhnya menjadi tanggung jawab developer.
